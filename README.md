@@ -57,7 +57,7 @@ ai-movie-recommender/
 1. Clone the repository and enter the folder:
 
    ```bash
-   git clone https://github.com/<your-username>/ai-movie-recommender.git
+   git clone https://github.com/nexusknox/ai-movie-recommender.git
    cd ai-movie-recommender
    ```
 
